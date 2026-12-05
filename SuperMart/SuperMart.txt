@@ -1,0 +1,27 @@
+The Case Study
+
+
+Company: SuperMart Retail, a US-based seller of Furniture, Office Supplies and Technology to Consumers, Corporates and Home Offices across 4 regions.
+
+Situation: Sales have grown over the last few years but the CFO suspects profit isn't growing at the same pace. The leadership team has asked for a data-driven review.
+
+Business problem: Sales grew from 2014 to 2017 but profit not keeping pace with sales and where should we act to improve profitability without hurting growth? 
+		  Also, Where is profit leaking and what should leadership do about it?
+
+Stakeholders: CEO (overall health), Sales Head (regions, segments), Merchandising Head (products, discounts), Operations Head (shipping).
+
+
+What I built?(Profitability Analysis (SQL + Power BI)
+
+- A star schema (1 fact + 4 dimension tables) in SQL Server.
+- Data-quality checks and cleaning (duplicates, missing postal codes, inconsistent product names).
+- Analysis queries using window functions: MoM/YoY growth, RFM segmentation, Pareto, cohort retention.
+- A written report with findings and recommendations.
+
+
+Tools: SQL Server, Power BI Desktop, DAX, Git.
+
+
+
+Note: The dataset is synthetic, modeled on the Sample Superstore schema,
+      so figures do not describe a real company.
