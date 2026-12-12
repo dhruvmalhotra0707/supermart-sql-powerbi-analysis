@@ -1,3 +1,3 @@
 #POWER BI Dashboard link
 
-https://app.powerbi.com/groups/me/reports/76677209-e743-4a1d-a978-42167132b1ac/b6b625a803e733ae2331?experience=power-bi
+https://app.powerbi.com/groups/95908dce-0518-432e-95d0-b3d991b0b789/reports/0e23dd85-554f-4709-ad6b-7d506136ae08/b6b625a803e733ae2331?experience=power-bi
